@@ -1,0 +1,11 @@
+{
+  "name": "BlackjackKit",
+  "note": "本地完成待发布：去重扫描全部 status.json 无同名、与已有项目功能不重复，GitHub 精确名 blackjackkit 搜索无命中保留原名；48/48 测试全过（含全新复制目录复跑）；三语 README + MIT；3 条 Angular 提交，无远程、未推送",
+  "progress": 100,
+  "slug": "blackjackkit",
+  "stage": "待发布",
+  "tests_passed": 48,
+  "tests_total": 48,
+  "topic": "21 点核心规则与基本策略（牌靴/发牌、软硬 A 点数、基本策略建议、期望模拟、CLI；娱乐用途）",
+  "updated_at": "2026-12-30T12:07:01+08:00"
+}
